@@ -1,0 +1,18 @@
+
+@import "seccion1.css";
+@import "seccion2.css";
+@import "seccion3.css";
+@import "footer.css";
+
+/* Estilos generales sencillos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #161439;
+}

@@ -1,0 +1,101 @@
+/* --- SECCIÓN 2: (PC) --- */
+.seccion-sede {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    min-height: 85vh;
+}
+
+.sede-izquierda {
+    width: 45%;
+}
+
+.titulo-sede {
+    font-size: 48px;
+    color: #161439;
+    margin-bottom: 20px;
+}
+
+.descripcion-sede {
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.lista-carreras {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.item-carrera {
+    background-color: #f3f4f6;
+    padding: 12px 15px;
+    border-left: 3px solid #6b7280;
+    font-size: 14px;
+    color: #1f2937;
+    width: 75%;
+}
+
+.datos-sede {
+    display: flex;
+    gap: 120px;
+}
+
+.dato-numero {
+    font-size: 32px;
+    font-weight: bold;
+    color: #6d28d9;
+}
+
+.sede-derecha {
+    width: 45%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.imagen-sede {
+    width: 85%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* --- RESPONSIVO CELULAR (Sección 2) --- */
+@media (max-width: 768px) {
+    .seccion-sede {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .sede-izquierda {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .titulo-sede {
+        font-size: 36px;
+    }
+
+    .item-carrera {
+        width: 100%;
+    }
+
+    .datos-sede {
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .sede-derecha {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .imagen-sede {
+        width: 100%;
+        height: 350px;
+    }
+}

@@ -1,0 +1,98 @@
+/* --- SECCIÓN 3: (PC) --- */
+.seccion-escuelas {
+    padding: 60px 80px;
+}
+
+.escuelas-cabecera {
+    margin-bottom: 40px;
+}
+
+.titulo-escuelas {
+    font-size: 36px;
+    color: #161439;
+    margin-bottom: 10px;
+}
+
+.subtitulo-escuelas {
+    font-size: 15px;
+    color: #4b5563;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.tarjeta-escuela {
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.imagen-tarjeta {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.titulo-tarjeta {
+    font-size: 20px;
+    color: #161439;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.texto-tarjeta {
+    font-size: 13px;
+    color: #4b5563;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1; /* Empuja el botón hacia abajo para que queden alineados */
+}
+
+.boton-plan {
+    display: block;
+    width: 100%;
+    background-color: #7c3aed;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 0;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all .5s linear;
+}
+
+.boton-plan:hover {
+    background-color: #33057d;
+}
+
+/* --- RESPONSIVO CELULAR (Sección 3) --- */
+@media (max-width: 768px) {
+    .seccion-escuelas {
+        padding: 40px 20px;
+    }
+
+    .titulo-escuelas {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .subtitulo-escuelas {
+        text-align: center;
+    }
+
+    .contenedor-tarjetas {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .tarjeta-escuela {
+        width: 100%;
+    }
+}
